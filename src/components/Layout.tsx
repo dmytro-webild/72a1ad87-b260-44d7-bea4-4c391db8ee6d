@@ -12,28 +12,12 @@ export default function Layout() {
     "href": "/"
   },
   {
-    "name": "Services",
-    "href": "/services"
-  },
-  {
     "name": "About",
     "href": "/about"
   },
   {
     "name": "Contact",
     "href": "/contact"
-  },
-  {
-    "name": "Hero",
-    "href": "#hero"
-  },
-  {
-    "name": "Services Bento",
-    "href": "#services-bento"
-  },
-  {
-    "name": "Work Process",
-    "href": "#work-process"
   }
 ];
 
