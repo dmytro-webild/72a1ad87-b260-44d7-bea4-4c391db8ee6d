@@ -12,7 +12,7 @@ export default function ContactPage() {
       text="Tell us what you need. We'll be in touch within 24 hours."
       primaryButton={{
         text: "Contact Us Now",
-        href: "reachdesignlabsco@gmail.com",
+        href: "mailto:reachdesignlabsco@gmail.com",
       }}
       secondaryButton={{
         text: "Back Home",
